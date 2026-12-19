@@ -1,6 +1,6 @@
 ---
 name: sigmaos-agent-cline-maintenance
-description: Maintain SigmaOS-agent-cline (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-agent-cline (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-agent-cline Maintenance & Parity Skill
