@@ -1,6 +1,6 @@
 # SigmaOS-agent-cline
 
-GitHub description is a placeholder; component scope remains unclassified.
+Cline integration.
 
 - **Category:** System Services
 - **Engine:** service_daemon
