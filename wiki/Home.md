@@ -4,7 +4,7 @@ Cline integration.
 
 ## Overview
 
-`SigmaOS-agent-cline` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-agent-cline` — Scaffold stub — consolidated into SigmaOS-herdr. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
